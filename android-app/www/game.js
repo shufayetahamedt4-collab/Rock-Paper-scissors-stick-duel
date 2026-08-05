@@ -1717,7 +1717,7 @@ const Main = {
     ctx.fillRect(0, 0, W, H);
 
     ctx.save();
-    ctx.translate(this.OFFX + W / 2, this.OFFY + H / 2);
+    ctx.translate(W / 2, H / 2);
     ctx.rotate(Camera.rot);
     ctx.scale(this.SCALE * Camera.zoom, this.SCALE * Camera.zoom);
     ctx.translate(-VW / 2 + Camera.ox, -VH / 2 + Camera.oy);
