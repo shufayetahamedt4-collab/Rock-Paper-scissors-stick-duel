@@ -1645,6 +1645,17 @@ const Main = {
     this.SCALE = Math.min(w / VW, h / VH);
     this.OFFX = (w - VW * this.SCALE) / 2;
     this.OFFY = (h - VH * this.SCALE) / 2;
+    // Tell the HUD how wide the playable (canvas) area is, so the life bars
+    // stick to the game itself instead of the letterbox bars on desktop.
+    const left = Math.max(0, this.OFFX);
+    const right = Math.max(0, w - (this.OFFX + VW * this.SCALE));
+    const top = Math.max(0, this.OFFY);
+    const bottom = Math.max(0, h - (this.OFFY + VH * this.SCALE));
+    const root = document.documentElement;
+    root.style.setProperty('--game-left', left + 'px');
+    root.style.setProperty('--game-right', right + 'px');
+    root.style.setProperty('--game-top', top + 'px');
+    root.style.setProperty('--game-bottom', bottom + 'px');
   },
 
   onKey(e) {

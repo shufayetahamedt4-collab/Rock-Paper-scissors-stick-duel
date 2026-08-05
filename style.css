@@ -26,8 +26,8 @@ canvas#game { position: absolute; inset: 0; display: block; width: 100%; height:
 /* ==================== HUD ==================== */
 #hud {
   position: absolute;
-  top: calc(10px + env(safe-area-inset-top));
-  left: 0; right: 0;
+  top: calc(var(--game-top, 0px) + 10px + env(safe-area-inset-top));
+  left: var(--game-left, 0px); right: var(--game-right, 0px);
   display: flex; align-items: flex-start; justify-content: space-between;
   padding: 0 12px; pointer-events: none; z-index: 10;
 }
@@ -88,9 +88,10 @@ canvas#game { position: absolute; inset: 0; display: block; width: 100%; height:
 
 /* ==================== Choice buttons (hand gestures) ==================== */
 .buttons {
-  position: absolute; left: 0; right: 0; bottom: 0;
+  position: absolute;
+  left: var(--game-left, 0px); right: var(--game-right, 0px); bottom: 0;
   display: flex; justify-content: center; gap: 10px;
-  padding: 0 12px calc(14px + env(safe-area-inset-bottom));
+  padding: 0 12px calc(var(--game-bottom, 0px) + 14px + env(safe-area-inset-bottom));
   z-index: 10; transition: opacity 0.22s ease, transform 0.22s ease;
 }
 .buttons.fade { opacity: 0; transform: translateY(14px); pointer-events: none; }
