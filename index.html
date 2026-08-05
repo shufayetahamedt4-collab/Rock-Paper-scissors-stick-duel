@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<!-- YouTube Playables friendly viewport: portrait, no zoom, fullscreen -->
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0e1730">
+<meta name="mobile-web-app-capable" content="yes">
+<title>Stick Duel: Rock Paper Scissors</title>
+<!-- Inline data favicon: avoids any network request -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✊✌️</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game-root">
+
+  <!-- Game canvas (renders arena, characters, blasts, effects) -->
+  <canvas id="game"></canvas>
+
+  <!-- ===== HUD ===== -->
+  <header id="hud">
+    <div class="hud-side">
+      <div class="hud-name">YOU</div>
+      <div id="player-hearts" class="hpbar" aria-label="Player health"><div class="hp-fill hp-fill-player"></div></div>
+    </div>
+
+    <div id="hud-center">
+      <div class="hud-btns">
+        <button id="profile-btn" class="meta-btn" aria-label="Profile">👤</button>
+        <button id="settings-btn" class="meta-btn" aria-label="Settings">⚙️</button>
+        <button id="mute-btn" class="meta-btn" aria-label="Toggle sound">🔊</button>
+      </div>
+      <div id="round-ind" class="round-ind">ROUND 1</div>
+    </div>
+
+    <div class="hud-side right">
+      <div id="cpu-hearts" class="hpbar" aria-label="CPU health"><div class="hp-fill hp-fill-cpu"></div></div>
+      <div class="hud-name">CPU</div>
+    </div>
+  </header>
+
+  <!-- ===== Choice buttons (hand gestures) ===== -->
+  <nav id="buttons" class="buttons" aria-label="Choose your move">
+    <button class="choice-btn" data-choice="rock" disabled>
+      <span class="choice-emoji">✊</span>
+      <span class="choice-label">Rock</span>
+    </button>
+    <button class="choice-btn" data-choice="paper" disabled>
+      <span class="choice-emoji">✋</span>
+      <span class="choice-label">Paper</span>
+    </button>
+    <button class="choice-btn" data-choice="scissors" disabled>
+      <span class="choice-emoji">✌️</span>
+      <span class="choice-label">Scissors</span>
+    </button>
+  </nav>
+
+  <!-- ===== Match end overlay ===== -->
+  <div id="overlay" class="overlay hidden">
+    <div id="overlay-title" class="overlay-title"></div>
+    <div id="overlay-sub" class="overlay-sub"></div>
+    <div class="overlay-actions">
+      <button id="play-again" class="play-again hidden">▶ PLAY AGAIN</button>
+    </div>
+  </div>
+
+  <!-- ===== Meta screens: Profile / Settings ===== -->
+  <div id="meta-overlay" class="meta-overlay hidden">
+
+    <!-- Profile -->
+    <div class="meta-panel" id="panel-profile">
+      <div class="panel-head">
+        <h2>👤 Profile</h2>
+        <button class="close-btn" data-close="profile">✕</button>
+      </div>
+      <div id="profile-stats" class="profile-stats"></div>
+      <h3 class="ach-head">🏆 Achievements</h3>
+      <div id="achievements-list" class="achievements-list"></div>
+    </div>
+
+    <!-- Settings -->
+    <div class="meta-panel" id="panel-settings">
+      <div class="panel-head">
+        <h2>⚙️ Settings</h2>
+        <button class="close-btn" data-close="settings">✕</button>
+      </div>
+      <div class="setting-row"><span>🎵 Music</span><button class="switch" id="sw-music" data-setting="music"><span class="knob"></span></button></div>
+      <div class="setting-row"><span>🔊 Sound Effects</span><button class="switch" id="sw-sfx" data-setting="sfx"><span class="knob"></span></button></div>
+      <div class="setting-row"><span>📳 Vibration</span><button class="switch" id="sw-vibration" data-setting="vibration"><span class="knob"></span></button></div>
+      <button id="reset-btn" class="reset-btn">🗑 Reset Progress</button>
+    </div>
+
+  </div>
+
+  <!-- ===== Achievement / notification toast ===== -->
+  <div id="toast" class="toast hidden"></div>
+
+  <!-- ===== Hidden debug panel (press D) ===== -->
+  <pre id="debug" class="debug hidden"></pre>
+
+</div>
+<script src="game.js"></script>
+</body>
+</html>

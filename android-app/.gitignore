@@ -1,0 +1,13 @@
+node_modules/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/capacitor-cordova-android-plugins/build/
+gradle-build.log
+gradle-release.log
+*.log
+
+# SECRET — never commit the upload keystore or its credentials
+android/keystore.properties
+android/release/

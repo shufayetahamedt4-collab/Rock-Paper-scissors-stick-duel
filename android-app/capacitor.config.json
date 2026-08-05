@@ -1,0 +1,9 @@
+{
+  "appId": "com.stickduel.rps",
+  "appName": "Stick Duel",
+  "webDir": "www",
+  "backgroundColor": "#0e1730",
+  "android": {
+    "allowMixedContent": false
+  }
+}

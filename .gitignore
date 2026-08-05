@@ -1,0 +1,15 @@
+# Freebuff desktop app data
+.freebuff/
+desktop-v2.db
+desktop-v2.db-shm
+desktop-v2.db-wal
+server.pid
+preview.html
+
+# Built binaries (GitHub Pages only needs source files)
+*.apk
+*.aab
+
+# OS junk
+Thumbs.db
+.DS_Store
