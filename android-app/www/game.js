@@ -1,6 +1,6 @@
 'use strict';
 /* ============================================================
-   Stick Duel: Rock Paper Scissors
+   Scissors: Rock Paper Scissors
    Pure HTML5 + Canvas — YouTube Playables ready.
    No external assets: all audio is synthesized via WebAudio.
 

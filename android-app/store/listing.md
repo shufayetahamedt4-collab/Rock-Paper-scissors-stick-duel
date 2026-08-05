@@ -1,4 +1,4 @@
-# Play Store Listing — Stick Duel: Rock Paper Scissors
+# Play Store Listing — Scissors: Rock Paper Scissors
 
 Everything below is ready to paste into Play Console → App content / Store listing.
 
@@ -6,10 +6,9 @@ Everything below is ready to paste into Play Console → App content / Store lis
 
 ## App name (≤ 30 chars)
 ```
-Stick Duel: RPS
+Scissors
 ```
-(14 chars ✓ — note: the full title "Stick Duel: Rock Paper Scissors" is 31 chars
-and Play Console will REJECT it; use the short form or just "Stick Duel".)
+(8 chars ✓)
 
 ## Short description (≤ 80 chars)
 ```
@@ -19,7 +18,7 @@ Epic 1v1 rock-paper-scissors duels. Beat the CPU, win streaks, unlock achievemen
 
 ## Full description (≤ 4000 chars)
 ```
-STICK DUEL — the rock-paper-scissors battle you can't put down.
+SCISSORS — the rock-paper-scissors battle you can't put down.
 
 Pick ✊ Rock, ✋ Paper or ✌️ Scissors and fire a devastating energy blast at
 your CPU rival. Every duel is a lightning-fast exchange of signs, blasts and

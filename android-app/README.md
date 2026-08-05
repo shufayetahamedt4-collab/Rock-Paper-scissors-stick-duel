@@ -1,4 +1,4 @@
-# Stick Duel — Android APK
+# Scissors — Android APK
 
 This folder wraps the web game into an installable Android app with
 **Capacitor** (a WebView shell). The game itself is unchanged — it runs in
@@ -9,7 +9,7 @@ Built APK: **`../StickDuel.apk`** (debug-signed, sideload-ready, ~3.8 MB).
 | | |
 |---|---|
 | Package | `com.stickduel.rps` |
-| App name | Stick Duel |
+| App name | Scissors |
 | Version | 1.0 (code 1) |
 | Min / target SDK | 22 (Android 5.1) / 34 |
 | Permissions | Internet, Vibrate (in-game haptics) |

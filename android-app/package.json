@@ -1,7 +1,7 @@
 {
   "name": "stick-duel-rps",
   "version": "1.0.0",
-  "description": "Stick Duel: Rock Paper Scissors — Android APK (Capacitor wrapper)",
+  "description": "Scissors: Rock Paper Scissors — Android APK (Capacitor wrapper)",
   "private": true,
   "scripts": {
     "sync": "cap sync android",

@@ -98,7 +98,7 @@ def make_feature_graphic():
     f_sub = font('arial.ttf', 40)
     f_tag = font('arial.ttf', 26)
 
-    title = 'STICK DUEL'
+    title = 'SCISSORS'
     sub = 'ROCK  ·  PAPER  ·  SCISSORS'
     tag = 'Beat the CPU in a duel of hands!'
 

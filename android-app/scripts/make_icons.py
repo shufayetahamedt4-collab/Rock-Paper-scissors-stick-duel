@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate Stick Duel launcher icons + splash screen (pure PIL, no deps).
+"""Generate Scissors launcher icons + splash screen (pure PIL, no deps).
 
 Outputs into the Capacitor android res tree:
   mipmap-*/ic_launcher.png          legacy launcher icon

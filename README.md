@@ -1,4 +1,4 @@
-# Stick Duel: Rock Paper Scissors
+# Scissors: Rock Paper Scissors
 
 A complete, YouTube Playables–ready HTML5 game built with **zero dependencies** —
 pure HTML, CSS and Canvas. No build tools, no frameworks, no backend, no assets

@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Stick Duel: Rock Paper Scissors** ("the App") is a single-player offline
+**Scissors: Rock Paper Scissors** ("the App") is a single-player offline
 game. This policy explains what information the App collects.
 
 **Effective date:** August 5, 2026
